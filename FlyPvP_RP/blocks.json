@@ -69,5 +69,25 @@
     "textures": "christmas_lantern",
     "sound": "wood",
     "isotropic": true
+  },
+  "flypvp:plaza_tile": {
+    "textures": "plaza_tile",
+    "sound": "stone",
+    "isotropic": true
+  },
+  "flypvp:plaza_path": {
+    "textures": "plaza_path",
+    "sound": "stone",
+    "isotropic": true
+  },
+  "flypvp:gold_trim": {
+    "textures": "gold_trim",
+    "sound": "stone",
+    "isotropic": true
+  },
+  "flypvp:ice_path": {
+    "textures": "ice_path",
+    "sound": "glass",
+    "isotropic": true
   }
 }

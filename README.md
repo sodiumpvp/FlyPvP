@@ -11,9 +11,28 @@ tracked in-world. All of it is driven by one script (`scripts/main.js`,
 > Pack version inside the manifests/script: **1.2.0** · Requires Minecraft
 > Bedrock **1.21.100+** · Behavior pack + resource pack.
 
+## What's new in 2.0.0
+
+- **Sidebar scoreboard** — a real per-player sidebar (mode, kit, rating, W-L,
+  kills, FFA kills / opponent) replaces the old action-bar text.
+  Toggle it with `/flypvp:sidebar <on|off>`.
+- **Skinned lobby NPCs** — custom humanoid entities with generated skin
+  textures stand at seven stations (Duels, Ranked, FFA, Tournament, Kits,
+  Stats, Leaderboard). Right-click one to open its menu instead of hunting
+  for invisible armor stands.
+- **Custom plaza blocks in the lobby** — new `flypvp:plaza_tile`,
+  `flypvp:plaza_path`, `flypvp:gold_trim` and `flypvp:ice_path` blocks with
+  generated textures rebuild the spawn as a proper PvP plaza.
+- **Icon menus** — every menu button now has a custom generated icon, and
+  the lobby menu compass in your hotbar opens the main menu.
+- **Rewritten kits** — all 11 kits are defined in one place with proper
+  wearable armor sets and enchantments, plus real splash potions for the
+  pot kits. FFA respawns now restore your chosen kit.
+- **Clean rewrite** — the script is a single tidy 900-line file (each
+  function defined once). v1 save data (stats, ratings, tiers) carries over.
 ## Download / install
 
-Grab **`FlyPvP_v1.2.0.mcaddon`** from the
+Grab **`FlyPvP_v2.0.0.mcaddon`** from the
 [latest release](https://github.com/sodiumpvp/FlyPvP/releases), or
 `FlyPvP_v1_2.mcaddon` from the repo root. Open the `.mcaddon` with Minecraft
 Bedrock to import both packs, then activate them on your world.
@@ -42,29 +61,32 @@ In-game, open the menu with **`/flypvp:menu`**. Other commands:
 - **Statistics & leaderboards** — kills/deaths, K/D, duel/ranked W/L, FFA
   stats, tournament wins, recent match history, and top-10 boards for duel
   wins, FFA kills, and ranked rating.
-- **HUD scoreboard** — action-bar display (player, mode, tier, rating, W/L,
-  FFA kills…) with editable lines/placeholders, toggled per player.
+- **Sidebar scoreboard** — a real sidebar on the right of the screen (mode,
+  kit, rating, W/L, kills, FFA kills / opponent), toggled per player with
+  `/flypvp:sidebar <on|off>`.
 
 ## Kits (11 presets)
 
 MoneySMP, DiaSMP, SMP, Sword, Axe, Mace, Spear Mace, Cart, UHC, NethPot,
 and DiaPot — netherite/diamond gear, pots, crystals, totems, ender pearls,
-wind charges, TNT minecarts, etc. Kits include armor and enchantments, and
-the **Kit Editor** lets each player save their own inventory/armor/offhand
-layout per kit. (Layouts only rearrange the preset's own items.)
+wind charges, TNT minecarts, etc. Every kit gives a full wearable armor
+set (enchanted Protection/Unbreaking) and its items, with real splash
+potions for the pot kits.
 
 ## Christmas lobby & arenas (admin-generated)
 
-Admins (players tagged `admin` or `flypvp.admin`) can generate, in survival-safe
+Admins (players tagged `admin`, `flypvp.admin`, or `flypvp_admin`) can generate, in survival-safe
 staged jobs that don't overwrite existing blocks:
 
-- a **Christmas lobby** — snow plaza with paths, a tiered Christmas tree,
+- a **PvP plaza lobby** built from the custom blocks — plaza tiles, gold
+  trim, ice paths, a tiered Christmas tree,
   four village houses, candy-cane markers, presents, a frozen pond with an
-  ice bridge, ice fountains, snowmen and reindeer silhouettes, plus podium
-  stations;
+  ice bridge, ice fountains, snowmen and reindeer silhouettes, podium stations, and seven
+  skinned NPCs (Duels, Ranked, FFA, Tournament, Kits, Stats, Leaderboard)
+  — right-click an NPC to open its menu;
 - **11 kit arena pads** with saved duel spawn points, and an FFA arena;
-- an **admin panel** to set the lobby location, refresh podiums, toggle NPC
-  stations, manage the staff directory, configure ranked/FFA/HUD settings,
+- an **admin panel** to set the lobby location, refresh podiums, toggle the sidebar,
+  configure ranked/tournament settings,
   reset a player's stats, and view diagnostics (players, queue sizes,
   stored-player records, database size).
 
@@ -93,7 +115,7 @@ Christmas wool, and Christmas lantern.
 ```sh
 cd FlyPvP_BP && zip -r ../FlyPvP_BP.mcpack . -x '.*' && cd ..
 cd FlyPvP_RP && zip -r ../FlyPvP_RP.mcpack . -x '.*' && cd ..
-zip FlyPvP_v1.2.0.mcaddon FlyPvP_BP.mcpack FlyPvP_RP.mcpack
+zip FlyPvP_v2.0.0.mcaddon FlyPvP_BP.mcpack FlyPvP_RP.mcpack
 ```
 
 Created by Lemon Code, an AI agent, on behalf of sodiumpvp.

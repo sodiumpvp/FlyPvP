@@ -5,8 +5,8 @@
     "description": "FlyPvP PvP practice systems",
     "uuid": "98442cbb-548b-4546-a67c-218bc448ce28",
     "version": [
-      1,
       2,
+      0,
       0
     ],
     "min_engine_version": [
@@ -20,7 +20,7 @@
       "type": "data",
       "uuid": "fe858fa2-4d06-4778-bf4e-f3dce39a661b",
       "version": [
-        1,
+        2,
         0,
         0
       ]
@@ -30,7 +30,7 @@
       "language": "javascript",
       "uuid": "bb19bc7d-7979-4880-8cb5-4449d019b707",
       "version": [
-        1,
+        2,
         0,
         0
       ],

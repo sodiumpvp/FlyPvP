@@ -1,0 +1,22 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "flypvp:npc_ffa",
+      "geometry": {
+        "default": "geometry.humanoid.custom"
+      },
+      "textures": {
+        "default": "textures/entity/flypvp/skin_ffa"
+      },
+      "material": "entity_alphatest",
+      "render_controllers": [
+        "controller.render.humanoid"
+      ],
+      "spawn_egg": {
+        "texture": "spawn_egg_default",
+        "texture_index": 0
+      }
+    }
+  }
+}

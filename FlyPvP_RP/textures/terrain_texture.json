@@ -45,6 +45,18 @@
     },
     "christmas_lantern": {
       "textures": "textures/blocks/christmas_lantern"
+    },
+    "plaza_tile": {
+      "textures": "textures/blocks/plaza_tile"
+    },
+    "plaza_path": {
+      "textures": "textures/blocks/plaza_path"
+    },
+    "gold_trim": {
+      "textures": "textures/blocks/gold_trim"
+    },
+    "ice_path": {
+      "textures": "textures/blocks/ice_path"
     }
   }
 }
