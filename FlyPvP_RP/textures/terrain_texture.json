@@ -1,0 +1,50 @@
+{
+  "resource_pack_name": "FlyPvP",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "present_red": {
+      "textures": "textures/blocks/present_red"
+    },
+    "present_green": {
+      "textures": "textures/blocks/present_green"
+    },
+    "candy_cane": {
+      "textures": "textures/blocks/candy_cane"
+    },
+    "ice_crystal": {
+      "textures": "textures/blocks/ice_crystal"
+    },
+    "gingerbread": {
+      "textures": "textures/blocks/gingerbread"
+    },
+    "christmas_lights": {
+      "textures": "textures/blocks/christmas_lights"
+    },
+    "snowy_wood": {
+      "textures": "textures/blocks/snowy_wood"
+    },
+    "tree_leaves": {
+      "textures": "textures/blocks/tree_leaves"
+    },
+    "ornament": {
+      "textures": "textures/blocks/ornament"
+    },
+    "christmas_star": {
+      "textures": "textures/blocks/christmas_star"
+    },
+    "frozen_glass": {
+      "textures": "textures/blocks/frozen_glass"
+    },
+    "gingerbread_roof": {
+      "textures": "textures/blocks/gingerbread_roof"
+    },
+    "christmas_wool": {
+      "textures": "textures/blocks/christmas_wool"
+    },
+    "christmas_lantern": {
+      "textures": "textures/blocks/christmas_lantern"
+    }
+  }
+}

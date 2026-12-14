@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "FlyPvP Resource Pack",
+    "description": "FlyPvP Christmas PvP assets",
+    "uuid": "bb4e67d0-5cc7-4e82-8573-257aa0f12469",
+    "version": [
+      1,
+      2,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      100
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "e33e4c28-0a5d-4819-a730-9dd85271844a",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

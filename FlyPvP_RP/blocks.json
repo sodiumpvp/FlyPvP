@@ -1,0 +1,73 @@
+{
+  "format_version": "1.21.0",
+  "flypvp:present_red": {
+    "textures": "present_red",
+    "sound": "wool",
+    "isotropic": true
+  },
+  "flypvp:present_green": {
+    "textures": "present_green",
+    "sound": "wool",
+    "isotropic": true
+  },
+  "flypvp:candy_cane": {
+    "textures": "candy_cane",
+    "sound": "stone",
+    "isotropic": true
+  },
+  "flypvp:ice_crystal": {
+    "textures": "ice_crystal",
+    "sound": "glass",
+    "isotropic": true
+  },
+  "flypvp:gingerbread": {
+    "textures": "gingerbread",
+    "sound": "wood",
+    "isotropic": true
+  },
+  "flypvp:christmas_lights": {
+    "textures": "christmas_lights",
+    "sound": "glass",
+    "isotropic": true
+  },
+  "flypvp:snowy_wood": {
+    "textures": "snowy_wood",
+    "sound": "wood",
+    "isotropic": true
+  },
+  "flypvp:tree_leaves": {
+    "textures": "tree_leaves",
+    "sound": "wood",
+    "isotropic": true
+  },
+  "flypvp:ornament": {
+    "textures": "ornament",
+    "sound": "wood",
+    "isotropic": true
+  },
+  "flypvp:christmas_star": {
+    "textures": "christmas_star",
+    "sound": "wood",
+    "isotropic": true
+  },
+  "flypvp:frozen_glass": {
+    "textures": "frozen_glass",
+    "sound": "glass",
+    "isotropic": true
+  },
+  "flypvp:gingerbread_roof": {
+    "textures": "gingerbread_roof",
+    "sound": "wood",
+    "isotropic": true
+  },
+  "flypvp:christmas_wool": {
+    "textures": "christmas_wool",
+    "sound": "wood",
+    "isotropic": true
+  },
+  "flypvp:christmas_lantern": {
+    "textures": "christmas_lantern",
+    "sound": "wood",
+    "isotropic": true
+  }
+}

@@ -1,0 +1,12 @@
+pack.name=FlyPvP Resource Pack
+pack.description=Christmas PvP practice textures and blocks
+
+tile.flypvp:christmas_lights.name=Christmas Lights
+tile.flypvp:snowy_wood.name=Snowy Wood
+tile.flypvp:tree_leaves.name=Tree Leaves
+tile.flypvp:ornament.name=Ornament
+tile.flypvp:christmas_star.name=Christmas Star
+tile.flypvp:frozen_glass.name=Frozen Glass
+tile.flypvp:gingerbread_roof.name=Gingerbread Roof
+tile.flypvp:christmas_wool.name=Christmas Wool
+tile.flypvp:christmas_lantern.name=Christmas Lantern

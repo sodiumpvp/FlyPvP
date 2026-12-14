@@ -1,0 +1,58 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "FlyPvP Behavior Pack",
+    "description": "FlyPvP PvP practice systems",
+    "uuid": "98442cbb-548b-4546-a67c-218bc448ce28",
+    "version": [
+      1,
+      2,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      100
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "fe858fa2-4d06-4778-bf4e-f3dce39a661b",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "bb19bc7d-7979-4880-8cb5-4449d019b707",
+      "version": [
+        1,
+        0,
+        0
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "bb4e67d0-5cc7-4e82-8573-257aa0f12469",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.1.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.0.0"
+    }
+  ]
+}

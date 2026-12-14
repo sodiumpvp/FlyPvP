@@ -1,0 +1,3 @@
+*.mcpack
+.env
+node_modules/
