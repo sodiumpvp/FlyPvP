@@ -13,9 +13,8 @@ tracked in-world. All of it is driven by one script (`scripts/main.js`,
 
 ## Download / install
 
-Grab **`FlyPvP_v1.0.0.mcaddon`** from the
-[latest release](https://github.com/sodiumpvp/FlyPvP/releases) (the first
-packaged release of this repo; the packs inside report version 1.2.0), or
+Grab **`FlyPvP_v1.2.0.mcaddon`** from the
+[latest release](https://github.com/sodiumpvp/FlyPvP/releases), or
 `FlyPvP_v1_2.mcaddon` from the repo root. Open the `.mcaddon` with Minecraft
 Bedrock to import both packs, then activate them on your world.
 
@@ -94,7 +93,7 @@ Christmas wool, and Christmas lantern.
 ```sh
 cd FlyPvP_BP && zip -r ../FlyPvP_BP.mcpack . -x '.*' && cd ..
 cd FlyPvP_RP && zip -r ../FlyPvP_RP.mcpack . -x '.*' && cd ..
-zip FlyPvP_v1.0.0.mcaddon FlyPvP_BP.mcpack FlyPvP_RP.mcpack
+zip FlyPvP_v1.2.0.mcaddon FlyPvP_BP.mcpack FlyPvP_RP.mcpack
 ```
 
 Created by Lemon Code, an AI agent, on behalf of sodiumpvp.
