@@ -23,7 +23,7 @@ function save(){try{const raw=JSON.stringify(db);const size=24000;const count=Ma
 function log(s){try{world.sendMessage(`§c[FlyPvP]§r ${s}`);}catch{}}
 function pdata(p){const id=p.id;if(!db.players[id])db.players[id]={name:p.name,stats:{kills:0,deaths:0,duelWins:0,duelLosses:0,ffaKills:0,ffaDeaths:0,tournamentWins:0,rankedWins:0,rankedLosses:0,rating:0,streak:0,highestTier:'Rookie'},tier:'Rookie',history:[],layouts:{},cosmetics:[],mode:'lobby'};db.players[id].name=p.name;return db.players[id];}
 function tell(p,s){try{p.sendMessage(`§c[FlyPvP]§r ${s}`);}catch{}}
-function admin(p){return p.hasTag('admin')||p.hasTag('flypvp.admin');}
+function admin(p){return p.hasTag('admin')||(p.hasTag('flypvp.admin')||p.hasTag('flypvp_admin'));}
 function getPlayers(){return world.getPlayers();}
 function legacy_giveKit_1(p,name){const kit=KITS[name];if(!kit)return tell(p,'Unknown kit.');const inv=p.getComponent('minecraft:inventory')?.container;if(!inv)return tell(p,'Inventory unavailable.');inv.clearAll();for(const [id,count] of kit.items){try{inv.addItem(new ItemStack(id,count));}catch(e){tell(p,`Skipped unsupported item ${id}.`);}}pdata(p).lastKit=name;save();tell(p,`Loaded §e${name}§r kit. Armor/enchantments are not yet applied by this preset build.`);}
 function form(p,build){try{return build().show(p).catch(()=>({canceled:true}));}catch(e){tell(p,`Menu error: ${e}`);return Promise.resolve({canceled:true});}}
@@ -886,8 +886,8 @@ function tournamentRoundLaunch(operator){
     const a=getPlayers().find(p=>p.id===m.a),b=getPlayers().find(p=>p.id===m.b);
     if(!a||!b||inMatch(a)||inMatch(b)){waiting++;continue;}
     const kit=(t.kit&&KITS[t.kit])?t.kit:'Sword';
-    m.matchStarted=true;m.matchId=`tournament|${t.round}|${i}|${system.currentTick}`;
-    startMatch(a,b,kit,'tournament');launched++;
+    startMatch(a,b,kit,'tournament');
+    if(db.matches[a.id]){m.matchStarted=true;m.matchId=`tournament|${t.round}|${i}|${system.currentTick}`;launched++;}else waiting++;
   }
   save();tell(operator,`Tournament round ${t.round}: launched ${launched} match(es), ${waiting} waiting for both players online/free.`);
 }
@@ -1004,7 +1004,7 @@ handleDeath=function(player,killer){
   const d=pdata(player);d.stats.deaths=(d.stats.deaths||0)+1;
   if(d.mode==='ffa'){d.stats.ffaDeaths=(d.stats.ffaDeaths||0)+1;d.stats.ffaStreak=0;}
   const match=db.matches[player.id];if(match){const opponent=getPlayers().find(x=>x.id===match.opponent);if(opponent)finishMatch(opponent,player,'death');else{delete db.matches[player.id];d.mode='lobby';save();lobby(player);}return;}
-  if(d.mode==='ffa'){const id=player.id;system.runTimeout(()=>{const live=getPlayers().find(x=>x.id===id);if(!live||!db.queues.ffa.includes(id))return;const a=db.settings.arenas.FFA;if(!a)return;try{live.teleport({x:a.x,y:a.y,z:a.z},{dimension:world.getDimension(a.dimension||'overworld')});}catch{}giveKit(live,live.lastKit&&KITS[live.lastKit]?live.lastKit:'Sword');},20);}save();
+  if(d.mode==='ffa'){const id=player.id;system.runTimeout(()=>{const live=getPlayers().find(x=>x.id===id);if(!live||!db.queues.ffa.includes(id))return;const a=db.settings.arenas.FFA;if(!a)return;try{live.teleport({x:a.x,y:a.y,z:a.z},{dimension:world.getDimension(a.dimension||'overworld')});}catch{}giveKit(live,pdata(live).lastKit&&KITS[pdata(live).lastKit]?pdata(live).lastKit:'Sword');},20);}save();
 };
 
 // Tier tests are operator-run only; the public menu remains readable.
